@@ -2065,6 +2065,13 @@ button {
 /* ============================================================
    RESPONSIVE
    ============================================================ */
+/* Leave room under the footer links for the floating chat button */
+@media (max-width: 1340px) {
+  .footer {
+    padding-bottom: 6.5rem;
+  }
+}
+
 @media (max-width: 1020px) {
   .services__grid,
   .pricing__grid {
@@ -2346,8 +2353,23 @@ button {
   }
 
   .footer__bottom {
-    flex-direction: column;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 0.75rem;
+    row-gap: 0.9rem;
+    align-items: center;
+  }
+
+  .footer__flag-wrap {
+    order: -1;
+  }
+
+  .footer__flag-img {
+    height: 16px;
+  }
+
+  .footer__legal {
+    grid-column: 1 / -1;
   }
 
   .chatbot {
