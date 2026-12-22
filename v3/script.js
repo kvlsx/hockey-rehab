@@ -68,23 +68,23 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 const yearEl = document.getElementById('footerYear');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-/* --- Rink roadmap: play the sequence once when it scrolls in --- */
-const rinkEls = document.querySelectorAll('.steps');
+/* --- Recovery steps: play the sequence once when it scrolls in --- */
+const stepEls = document.querySelectorAll('.steps');
 
-if ('IntersectionObserver' in window && rinkEls.length) {
-  const rinkObserver = new IntersectionObserver((entries) => {
+if ('IntersectionObserver' in window && stepEls.length) {
+  const stepObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.remove('is-armed');
         entry.target.classList.add('is-live');
-        rinkObserver.unobserve(entry.target);
+        stepObserver.unobserve(entry.target);
       }
     });
   }, { threshold: 0.25 });
 
-  rinkEls.forEach(el => {
+  stepEls.forEach(el => {
     el.classList.add('is-armed');
-    rinkObserver.observe(el);
+    stepObserver.observe(el);
   });
 }
 
@@ -127,7 +127,7 @@ if (newsletterForm) {
 function showFeedback(message, type) {
   if (!newsletterFeedback) return;
   newsletterFeedback.textContent = message;
-  newsletterFeedback.style.color = type === 'error' ? '#a80f1d' : '#111111';
+  newsletterFeedback.style.color = type === 'error' ? '#a80f1d' : '#1d1d1b';
   newsletterFeedback.style.fontWeight = '600';
 }
 
