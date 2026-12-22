@@ -1,15 +1,14 @@
 /* ============================================================
    Hockey Rehab — styles.css
-   Practice yellow: the colour of a no-contact jersey, worn on
-   the way back from an injury. The clinic itself is tinted with
-   it, the people stay in full colour. Headings sit on the left,
-   content on the right, and strength climbs in steps.
+   Maple: the pale wood of a hockey stick. The clinic itself is
+   tinted with it, the people stay in full colour. Headings sit
+   on the left, content on the right, and strength climbs in steps.
    ============================================================ */
 
 :root {
-  --yellow: #ffd21f;
-  --yellow-mid: #ffe26e;
-  --yellow-pale: #fff2bd;
+  --maple: #dfccac;
+  --maple-mid: #e9dcc4;
+  --maple-pale: #f4ede0;
   --ink: #1d1d1b;
   --ink-soft: #55554f;
   --on-ink: #d4d4cd;
@@ -104,7 +103,7 @@ button {
 .pricing-card:last-child :focus-visible,
 .footer :focus-visible,
 .chatbot__header :focus-visible {
-  outline-color: var(--yellow);
+  outline-color: var(--maple);
 }
 
 .sr-only {
@@ -131,7 +130,7 @@ button {
   flex-shrink: 0;
   overflow: hidden;
   border-radius: 50%;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .logo-clip img {
@@ -210,7 +209,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .nav.scrolled {
@@ -299,7 +298,7 @@ button {
   width: min(420px, 100vw);
   padding: 5.5rem 1.75rem 2rem;
   overflow-y: auto;
-  background: var(--yellow);
+  background: var(--maple);
   transform: translateX(100%);
   visibility: hidden;
   transition: transform 0.3s ease, visibility 0.3s;
@@ -372,7 +371,7 @@ button {
 .hero {
   position: relative;
   overflow: hidden;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .hero__inner {
@@ -428,7 +427,7 @@ button {
 }
 
 /* Always as wide as the screen, so the people stay left of the copy.
-   A tall hero shows more plain yellow above them, a flat one crops the feet. */
+   A tall hero shows more plain wall above them, a flat one crops the feet. */
 .hero__photo img {
   position: absolute;
   top: max(0px, calc(100% - 56.25vw));
@@ -463,7 +462,7 @@ button {
 .trust-bar__stars {
   display: flex;
   gap: 0.15rem;
-  color: #f2b600;
+  color: #b98a3c;
 }
 
 .trust-bar__number {
@@ -490,7 +489,7 @@ button {
    ============================================================ */
 .page-hero {
   padding: clamp(4rem, 9vw, 8rem) 0 clamp(3rem, 6vw, 5.5rem);
-  background: var(--yellow) url('./room.jpg') right bottom / auto 100% no-repeat;
+  background: var(--maple) url('./room.jpg') right bottom / auto 100% no-repeat;
 }
 
 .page-hero__eyebrow {
@@ -544,7 +543,7 @@ button {
 }
 
 .service-card--hirp {
-  background: var(--yellow-pale);
+  background: var(--maple-pale);
 }
 
 .service-card__badge {
@@ -608,13 +607,13 @@ button {
 }
 
 .service-card--clinic .service-card__badge {
-  color: var(--yellow);
+  color: var(--maple);
 }
 
 .service-card--clinic .service-card__icon {
   top: clamp(1.75rem, 5vw, 4.5rem);
   right: clamp(1.75rem, 5vw, 4.5rem);
-  color: var(--yellow);
+  color: var(--maple);
   font-size: clamp(1.75rem, 4vw, 3.25rem);
 }
 
@@ -644,15 +643,15 @@ button {
 }
 
 .service-card--clinic .service-card__features i {
-  color: var(--yellow);
+  color: var(--maple);
 }
 
 .service-card--clinic .service-card__cta {
   align-self: end;
   justify-self: start;
   margin-top: 2.5rem;
-  border-color: var(--yellow);
-  background: var(--yellow);
+  border-color: var(--maple);
+  background: var(--maple);
   color: var(--ink);
 }
 
@@ -713,7 +712,7 @@ button {
   width: 3.5rem;
   height: 3.5rem;
   border-radius: 50%;
-  background: var(--yellow);
+  background: var(--maple);
   font-size: 1.3rem;
 }
 
@@ -758,17 +757,17 @@ button {
   min-height: var(--rise);
   padding: clamp(1.5rem, 2.6vw, 2.4rem);
   border-radius: var(--radius-lg);
-  background: var(--yellow-pale);
+  background: var(--maple-pale);
 }
 
 .step:nth-child(3) {
   --rise: 490px;
-  background: var(--yellow-mid);
+  background: var(--maple-mid);
 }
 
 .step:nth-child(5) {
   --rise: 580px;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .step__number {
@@ -860,7 +859,7 @@ button {
    ============================================================ */
 .newsletter {
   padding: var(--space-section) 0;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .newsletter .section-header__eyebrow {
@@ -934,7 +933,7 @@ button {
   min-height: 1.6em;
 }
 
-/* On the contact page the form follows a yellow hero, so it turns white */
+/* On the contact page the form follows a tinted hero, so it turns white */
 .page-hero + .newsletter {
   background: var(--white);
 }
@@ -965,7 +964,7 @@ button {
 .program__feature-icon {
   margin-bottom: 1.4rem;
   padding-bottom: 1.4rem;
-  border-bottom: 6px solid var(--yellow);
+  border-bottom: 6px solid var(--maple);
   font-size: 2.25rem;
   line-height: 1;
 }
@@ -1006,7 +1005,7 @@ button {
 .testimonial-card__stars {
   display: flex;
   gap: 0.2rem;
-  color: #f2b600;
+  color: #b98a3c;
 }
 
 .testimonials__aggregate-score {
@@ -1074,7 +1073,7 @@ button {
 }
 
 .pricing-card:nth-child(2) {
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .pricing-card:last-child {
@@ -1155,7 +1154,7 @@ button {
 }
 
 .pricing-card:last-child .pricing-card__features i {
-  color: var(--yellow);
+  color: var(--maple);
 }
 
 .pricing-card__feature--dim {
@@ -1168,8 +1167,8 @@ button {
 }
 
 .pricing-card:last-child .pricing-card__cta {
-  border-color: var(--yellow);
-  background: var(--yellow);
+  border-color: var(--maple);
+  background: var(--maple);
   color: var(--ink);
 }
 
@@ -1232,7 +1231,7 @@ button {
 
 .faq__question:hover .faq__icon,
 .faq__item.is-open .faq__icon {
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .faq__item.is-open .faq__icon {
@@ -1283,7 +1282,7 @@ button {
   justify-content: center;
   aspect-ratio: 1;
   border-radius: var(--radius-lg);
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 /* The source is a small round portrait on white: crop it to the circle */
@@ -1357,7 +1356,7 @@ button {
 }
 
 .mission .page-hero__eyebrow {
-  color: var(--yellow);
+  color: var(--maple);
 }
 
 .mission__quote {
@@ -1418,7 +1417,7 @@ button {
 }
 
 .contact-card:hover .contact-card__value {
-  text-decoration: underline 3px var(--yellow);
+  text-decoration: underline 3px var(--maple);
   text-underline-offset: 0.25em;
 }
 
@@ -1427,7 +1426,7 @@ button {
    ============================================================ */
 .cta-banner {
   padding: clamp(4rem, 9vw, 8rem) 0;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .cta-banner > .container {
@@ -1499,17 +1498,17 @@ button {
 }
 
 .legal-page li::marker {
-  color: #d9a900;
+  color: #b98a3c;
 }
 
 .legal-page__content a {
   font-weight: 600;
-  text-decoration: underline 2px var(--yellow);
+  text-decoration: underline 2px var(--maple);
   text-underline-offset: 0.2em;
 }
 
 .legal-page__content a:hover {
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 /* ============================================================
@@ -1566,13 +1565,13 @@ button {
 }
 
 .footer__social-link:hover {
-  background: var(--yellow);
+  background: var(--maple);
   color: var(--ink);
 }
 
 .footer__nav-heading {
   margin-bottom: 0.9rem;
-  color: var(--yellow);
+  color: var(--maple);
   font-size: var(--text-base);
   font-weight: 600;
 }
@@ -1634,7 +1633,7 @@ button {
   border: 3px solid var(--white);
   border-radius: 50%;
   background: var(--ink);
-  color: var(--yellow);
+  color: var(--maple);
   font-size: 1.35rem;
 }
 
@@ -1653,7 +1652,7 @@ button {
   height: 24px;
   border: 2px solid var(--white);
   border-radius: 12px;
-  background: var(--yellow);
+  background: var(--maple);
   color: var(--ink);
   font-size: 0.8rem;
   font-weight: 700;
@@ -1770,7 +1769,7 @@ button {
 
 .chatbot__msg--user .chatbot__msg-bubble {
   border-radius: 16px 16px 4px 16px;
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 .chatbot__quickreplies {
@@ -1791,13 +1790,13 @@ button {
   padding: 0.5rem 0.85rem;
   border: 0;
   border-radius: 10px;
-  background: var(--yellow-pale);
+  background: var(--maple-pale);
   font-size: 0.875rem;
   font-weight: 600;
 }
 
 .chatbot__qr-btn:hover {
-  background: var(--yellow);
+  background: var(--maple);
 }
 
 /* ============================================================
